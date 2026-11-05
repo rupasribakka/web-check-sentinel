@@ -1,37 +1,61 @@
-# WebCheck Sentinel
+# 🛡️ WebCheck Sentinel
 
-### Website Reconnaissance & Security Analysis Platform
+### See Beyond the Website.
 
-WebCheck Sentinel is a website analysis platform designed to help users understand a website's publicly accessible information, infrastructure, technologies, and security configuration.
+**WebCheck Sentinel** is a website reconnaissance and security analysis platform that brings publicly accessible website intelligence into one place.
 
-It is based on the open-source [Web-Check](https://github.com/Lissy93/web-check) project and retains its original MIT license and attribution.
+A website is more than what appears on the screen. Behind every domain are DNS records, servers, certificates, technologies, and security configurations. Sentinel helps explore these technical details through a centralized interface.
 
-## Overview
+> Explore the infrastructure. Understand the configuration. Discover what a website reveals.
 
-WebCheck Sentinel provides a centralized interface for examining publicly available website information. It helps users explore website infrastructure and identify useful security-related observations.
+---
 
-## Features
+## 🌐 Why WebCheck Sentinel?
 
-- **DNS Analysis** – Explore domain DNS records.
-- **SSL/TLS Analysis** – Examine SSL certificates and TLS configuration.
-- **HTTP Security Headers** – Inspect security-related HTTP response headers.
-- **IP & Server Information** – View publicly available IP and server details.
-- **Open Port Checks** – Examine available port information.
-- **Technology Detection** – Identify technologies used by a website.
-- **Website Information** – Explore redirects, cookies, and other website details.
+Understanding a website's technical environment often requires checking multiple tools and services.
 
-*These features are inherited from the upstream Web-Check implementation.*
+WebCheck Sentinel brings several website analysis checks together, helping users explore a website's publicly available technical information without switching between multiple platforms.
 
-## Technology Stack
+## 🔍 What Can You Discover?
 
-The project uses the technologies and dependencies provided by the original implementation. Refer to `package.json` for the exact dependency list.
+| Analysis Area | What It Helps You Explore |
+|---|---|
+| Domain & DNS Intelligence | DNS records, domain information and IP addresses |
+| SSL/TLS Inspection | SSL certificates and TLS connection details |
+| HTTP Security | HTTP response headers and security configurations |
+| Server Intelligence | Server information, location and open ports |
+| Technology Detection | Technologies and frameworks used by a website |
+| Website Analysis | Cookies, redirects, trackers and related information |
+| Threat Intelligence | Available threat and vulnerability-related checks |
 
-## Getting Started
+*The listed analysis capabilities are inherited from the upstream Web-Check implementation.*
+
+## ⚙️ How It Works
+
+1. **Enter a Website** – Provide a domain or website URL.
+2. **Initiate Analysis** – The application runs its available website checks.
+3. **Collect Information** – Relevant technical information is retrieved through the configured checks and services.
+4. **Explore Results** – Review the collected information through the analysis dashboard.
+
+## 🧰 Technology Stack
+
+This repository retains the technology stack of its upstream implementation. The main technologies include:
+
+- Astro
+- TypeScript and JavaScript
+- React and Svelte
+- Node.js
+- Express.js
+- Yarn
+
+Refer to `package.json` for the complete dependency list.
+
+## 🚀 Run Locally
 
 ### Prerequisites
 
-- Node.js (version compatible with the project)
-- Yarn
+- Node.js compatible with the project
+- Yarn package manager
 - Git
 
 ### Installation
@@ -42,43 +66,63 @@ cd web-check-sentinel
 yarn install
 ```
 
-### Run locally
+### Development
 
 ```bash
 yarn dev
 ```
 
-Open the local URL displayed in your terminal.
+Open the local development URL displayed in your terminal.
 
-### Production
+### Production Build
 
 ```bash
 yarn build
 yarn start
 ```
 
-## Live Demo
+Some analysis checks depend on external API credentials or system tools. Refer to `.env.sample` for the available configuration options.
 
-Coming soon.
+## 🔗 Live Demo
 
-## Project Structure
+**Coming soon.**
 
-- `src/` – Frontend application and UI components.
-- `api/` – Website analysis API endpoints.
-- `public/` – Static assets and resources.
-- `server.js` – Application server.
-- `package.json` – Project dependencies and scripts.
+## 📁 Project Structure
 
-## Credits & License
+```text
+web-check-sentinel/
+├── api/                  # Website analysis API endpoints
+├── public/               # Static assets
+├── src/
+│   ├── client/           # Frontend application
+│   ├── components/       # UI components
+│   ├── data/              # Analysis configuration
+│   ├── layouts/           # Page layouts
+│   └── pages/             # Application pages
+├── server.js              # Application server
+├── package.json           # Dependencies and scripts
+└── README.md
+```
 
-This project is based on **[Web-Check by Alicia Sykes (Lissy93)](https://github.com/Lissy93/web-check)**.
+## ⚠️ Responsible Use
 
-The original project is licensed under the MIT License. The original copyright and license notices are retained in the `LICENSE` file.
+Use website analysis tools only on domains you own or have explicit permission to assess. Some checks rely on third-party services and may have rate limits or availability restrictions.
 
-This repository is a separately maintained derivative project and is not an official Web-Check release.
+## 🙌 Credits & Acknowledgements
 
-Original author: [Alicia Sykes (Lissy93)](https://github.com/Lissy93)
+WebCheck Sentinel is based on **[Web-Check](https://github.com/Lissy93/web-check)**, originally created by **[Alicia Sykes (Lissy93)](https://github.com/Lissy93)**.
+
+The upstream project provided the foundation for the website analysis functionality and application structure. Original copyright notices and the MIT license are retained.
+
+This repository is an independently maintained derivative project and is not an official release of Web-Check.
+
+## 📄 License
+
+This project retains the original **MIT License**. See the [`LICENSE`](LICENSE) file for the complete license terms and copyright notice.
 
 ---
 
-**WebCheck Sentinel** | Website Reconnaissance & Security Analysis
+<p align="center">
+  <b>WebCheck Sentinel</b><br/>
+  See Beyond the Website.
+</p>
