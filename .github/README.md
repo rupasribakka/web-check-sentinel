@@ -1,205 +1,175 @@
 # Web-Check Sentinel
-### Website Security & Intelligence Platform
 
-<p align="center">
-  **Discover. Analyze. Secure.**
-</p>
-
-<p align="center">
-  An open-source website reconnaissance and security analysis platform designed to help users explore website infrastructure, identify potential security concerns, and understand publicly accessible technical information.
-</p>
-
-<p align="center">
-  ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-  ![Framework](https://img.shields.io/badge/Framework-Astro-orange.svg)
-  ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-red.svg)
-  ![Platform](https://img.shields.io/badge/Platform-Web-lightgrey.svg)
-</p>
-
----
+Comprehensive, on-demand open source intelligence for any website.
 
 ## Contents
 
 - [About](#about)
 - [Screenshot](#screenshot)
 - [Live Demo](#live-demo)
+- [Mirror](#mirror)
 - [Features](#features)
 - [Usage](#usage)
 - [Deployment](#deployment)
 - [Configuration Options](#configuration-options)
 - [Developer Setup](#developer-setup)
-- [Responsible Usage](#responsible-usage)
-- [Acknowledgements](#acknowledgements)
+- [Community](#community)
+- [Contributing](#contributing)
+- [Bugs](#bugs)
 - [License](#license)
 
 ## About
 
-Web-Check Sentinel is a website intelligence and security analysis platform that brings multiple website inspection capabilities together in one place.
+Get an insight into the inner workings of a given website: uncover potential attack vectors, analyse server architecture, view security configurations, and learn what technologies a site is using.
 
-It helps users explore the inner workings of a website by examining publicly accessible information, understanding server infrastructure, reviewing security configurations, and identifying technologies used by websites.
-
-### Problem Statement
-
-Website reconnaissance often requires multiple tools to collect information about domains, IP addresses, SSL certificates, server configurations, and security headers.
-
-Switching between different services can make the analysis process time-consuming and complicated.
-
-Web-Check Sentinel aims to simplify this process through a centralized interface that makes website inspection more accessible and organized.
+The aim is to help you easily understand, optimize and secure your website.
 
 ## Screenshot
 
-Explore the Web-Check Sentinel interface.
+Expand Screenshot
 
-<!-- Replace with your actual screenshot -->
-
-![Web-Check Sentinel Dashboard](docs/screenshots/dashboard.png)
+![Web-Check Sentinel Screenshot](docs/screenshots/screenshot.png)
 
 ## Live Demo
 
-**Live Application:** YOUR_DEPLOYED_WEBSITE_URL
+A hosted version can be accessed at: **YOUR_LIVE_WEBSITE_URL**
+
+## Mirror
+
+The source code is available in this GitHub repository.
 
 ## Features
 
-Web-Check Sentinel provides a collection of website inspection and reconnaissance checks.
-
-| Category | Description |
-|---|---|
-| IP Information | Retrieve website IP-related details |
-| DNS Analysis | Examine domain DNS records |
-| SSL/TLS | Inspect SSL certificates and connection security |
-| Security Headers | Review HTTP security headers |
-| Technology Detection | Identify technologies used by websites |
-| Server Information | Explore publicly available server details |
-| Domain Information | Examine domain-related information |
-| Network Analysis | Inspect available network information |
-| Performance Analysis | Explore website performance indicators |
-| Security Checks | Identify potential website security concerns |
-
-*The availability of results depends on individual checks, external APIs, and configuration.*
+See the available checks in the application to explore the full list of features and what each one does.
 
 ## Usage
 
-1. Open Web-Check Sentinel.
-2. Enter the target website URL or domain.
-3. Select or run the available analysis checks.
-4. Wait for the inspection results.
-5. Explore the collected website information and security insights.
+### Deployment - Option #1: Netlify
 
-Use only authorized targets and follow applicable usage restrictions.
+Deploy the application to Netlify using the supported deployment configuration.
 
-## Deployment
+### Deployment - Option #2: Vercel
 
-The application can be deployed using a supported hosting environment.
+Deploy the application to Vercel using the supported deployment configuration.
 
-Possible deployment options include:
+### Deployment - Option #3: Hostinger
 
-- Netlify
-- Vercel
-- Render
-- Docker
-- Self-hosted deployment
+Deploy the application on Hostinger using the appropriate project configuration.
 
-Deployment configuration may vary depending on API requirements and environment variables.
+### Deployment - Option #4: Render
+
+Deploy the application to Render using the supported deployment configuration.
+
+### Deployment - Option #5: Docker
+
+Run the application using Docker:
+
+```bash
+docker run -p 3000:3000 lissy93/web-check
+```
+
+Then open `localhost:3000`.
+
+### Deployment - Option #6: From Source
+
+Install the prerequisites listed in the Developing section, then run:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd YOUR_PROJECT_FOLDER
+yarn install
+yarn build
+yarn start
+```
 
 ## Configuration Options
 
-The application supports optional environment variables for configuring API integrations, server behavior, and available checks.
+By default, no configuration is needed.
 
-### API Keys
+However, optional environment variables can be configured to enable additional checks or increase rate limits for checks that use external APIs.
 
-| Variable | Purpose |
+### API Keys & Credentials
+
+| Key | Value |
 |---|---|
-| GOOGLE_CLOUD_API_KEY | Enables supported Google API checks |
-| SHODAN_API_KEY | Enables supported Shodan checks |
-| CLOUDMERSIVE_API_KEY | Enables Cloudmersive integration |
-| TRANCO_API_KEY | Supports domain ranking checks |
-| GITHUB_TOKEN | Supports GitHub-related checks |
-| CERTSPOTTER_TOKEN | Supports certificate and subdomain checks |
+| GOOGLE_CLOUD_API_KEY | Google API key with PageSpeed Insights and Safe Browsing APIs enabled |
+| SHODAN_API_KEY | Shodan API key for host names, server information and vulnerability checks |
+| CLOUDMERSIVE_API_KEY | Cloudmersive API key for website scanning |
+| TRANCO_API_KEY | Tranco API key for domain ranking checks |
+| TRANCO_USERNAME | Tranco account email |
+| GITHUB_TOKEN | GitHub token for increased API rate limits |
+| CERTSPOTTER_TOKEN | CertSpotter API token for subdomain checks |
 
-### Application Settings
+### Configuration Settings
 
-| Variable | Purpose |
+| Key | Value |
 |---|---|
-| PORT | API server port |
-| API_ENABLE_RATE_LIMIT | Controls API rate limiting |
-| PUBLIC_API_TIMEOUT_LIMIT | Sets API request timeout |
-| API_CORS_ORIGIN | Configures allowed origins |
-| API_DISABLED_CHECKS | Disables selected checks |
-| API_ENABLED_CHECKS | Enables selected checks |
-| API_BLOCKED_HOSTS | Defines hosts that must not be scanned |
-| CHROME_PATH | Sets Chromium executable path |
-| DISABLE_GUI | Disables the graphical interface |
-| PUBLIC_API_ENDPOINT | Configures the API endpoint |
+| PORT | Port to serve the API (e.g. 3000) |
+| API_ENABLE_RATE_LIMIT | Enable rate limiting for API endpoints |
+| PUBLIC_API_TIMEOUT_LIMIT | Timeout limit for API requests in milliseconds |
+| API_CORS_ORIGIN | Configure allowed origins |
+| API_DISABLED_CHECKS | Comma-separated list of checks to disable |
+| API_ENABLED_CHECKS | Run only the specified checks |
+| API_BLOCKED_HOSTS | Hosts that must never be scanned |
+| CHROME_PATH | Path to the Chromium executable |
+| DISABLE_GUI | Disable the graphical interface |
+| PUBLIC_API_ENDPOINT | Configure the API endpoint |
 
-All configuration options are optional unless required by a particular integration.
+All values are optional.
 
-Add required values to an `.env` file in the project root. Never commit API keys or other secrets to GitHub.
+You can add these as environment variables. Either put them directly into an `.env` file in the project's root, or configure them through your hosting provider, Docker environment, or your own environment variable management system.
+
+Note that values prefixed with `PUBLIC_` are read by the frontend at build time, so you need to rebuild after changing them.
 
 ## Developer Setup
 
-### Prerequisites
-
-Make sure you have the following installed:
-
-- Node.js (compatible project version)
-- Yarn
-- Git
-- Chromium (for checks that require it)
-
-### Installation
-
-**1. Clone the repository**
+Clone the repository:
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-**2. Navigate to the project folder**
+Navigate into the project directory:
 
 ```bash
 cd YOUR_PROJECT_FOLDER
 ```
 
-**3. Install dependencies**
+Install dependencies:
 
 ```bash
 yarn install
 ```
 
-**4. Start the development server**
+Start the development server:
 
 ```bash
 yarn dev
 ```
 
-**5. Build for production**
+You'll need Node.js (v22.23.4+ or v24.16+) installed, along with Yarn and Git.
 
-```bash
-yarn build
-```
+Some checks also require Chromium, traceroute and DNS utilities to be installed within your environment. These checks will be skipped if those packages are unavailable.
 
-**6. Start the production application**
+## Community
 
-```bash
-yarn start
-```
+### Contributing
 
-Open the local URL displayed in your terminal to access the application.
+Contributions of any kind are welcome and appreciated.
 
-## Responsible Usage
+To get started, fork the repository, make your changes, add, commit and push the code, then open a pull request.
 
-This platform is intended for educational purposes and authorized security analysis.
+If you're new to GitHub or open source, the Git documentation can help you get started.
 
-- Analyze websites only when you have permission or a legitimate basis.
-- Respect website terms of service and applicable laws.
-- Do not use the platform for unauthorized access or malicious activities.
-- Protect API credentials and sensitive information.
+## Bugs
 
-## Acknowledgements
+If you've found something that doesn't work as expected, or would like to suggest an improvement, please raise an issue in the GitHub repository.
 
-This project builds upon the open-source [Web Check](https://github.com/Lissy93/web-check) project.
-
-We acknowledge the original project and its contributions to open-source website reconnaissance and security analysis.
+For bug reports, include:
+- Steps to reproduce the issue.
+- Relevant system information.
+- Error messages or logs.
+- Screenshots, if applicable.
 
 ## License
 
@@ -210,7 +180,9 @@ See the [LICENSE](LICENSE) file for complete license information.
 ---
 
 <p align="center">
-  **Web-Check Sentinel**
-  <br/>
-  <i>Explore the Web. Understand Its Security.</i>
+
+**Web-Check Sentinel**
+
+*Thanks for visiting!*
+
 </p>
