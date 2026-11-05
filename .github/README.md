@@ -1,80 +1,150 @@
-# WebGuard
-### Website Security & Intelligence Analyzer
+# Web-Check Sentinel
+### Website Security & Intelligence Platform
 
 <p align="center">
-  **Discover • Analyze • Understand**
+  **Discover. Analyze. Secure.**
 </p>
 
 <p align="center">
-  A centralized platform for exploring website infrastructure, inspecting security configurations, and understanding publicly accessible web information.
+  An open-source website reconnaissance and security analysis platform designed to help users explore website infrastructure, identify potential security concerns, and understand publicly accessible technical information.
 </p>
 
 <p align="center">
-  ![License](https://img.shields.io/badge/License-MIT-blue)
-  ![Framework](https://img.shields.io/badge/Framework-Astro-orange)
-  ![Focus](https://img.shields.io/badge/Focus-Web%20Security-red)
-  ![Status](https://img.shields.io/badge/Status-Active-success)
+  ![License](https://img.shields.io/badge/License-MIT-blue.svg)
+  ![Framework](https://img.shields.io/badge/Framework-Astro-orange.svg)
+  ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-red.svg)
+  ![Platform](https://img.shields.io/badge/Platform-Web-lightgrey.svg)
 </p>
 
 ---
 
-## About the Project
+## Contents
 
-WebGuard is a web-based website security and intelligence analyzer that brings multiple website inspection capabilities together in one place.
+- [About](#about)
+- [Screenshot](#screenshot)
+- [Live Demo](#live-demo)
+- [Features](#features)
+- [Usage](#usage)
+- [Deployment](#deployment)
+- [Configuration Options](#configuration-options)
+- [Developer Setup](#developer-setup)
+- [Responsible Usage](#responsible-usage)
+- [Acknowledgements](#acknowledgements)
+- [License](#license)
 
-It helps users explore technical information about a website, examine its security configurations, and understand its publicly exposed digital footprint through an organized and interactive interface.
+## About
 
-The goal is to make website reconnaissance more accessible, understandable, and convenient.
+Web-Check Sentinel is a website intelligence and security analysis platform that brings multiple website inspection capabilities together in one place.
 
-## Why WebGuard?
+It helps users explore the inner workings of a website by examining publicly accessible information, understanding server infrastructure, reviewing security configurations, and identifying technologies used by websites.
 
-Website analysis often involves navigating multiple tools to collect information about domains, IP addresses, certificates, technologies, and security configurations.
+### Problem Statement
 
-WebGuard simplifies this process by providing a centralized environment where users can explore different aspects of a website without switching between multiple interfaces.
+Website reconnaissance often requires multiple tools to collect information about domains, IP addresses, SSL certificates, server configurations, and security headers.
+
+Switching between different services can make the analysis process time-consuming and complicated.
+
+Web-Check Sentinel aims to simplify this process through a centralized interface that makes website inspection more accessible and organized.
+
+## Screenshot
+
+Explore the Web-Check Sentinel interface.
+
+<!-- Replace with your actual screenshot -->
+
+![Web-Check Sentinel Dashboard](docs/screenshots/dashboard.png)
+
+## Live Demo
+
+**Live Application:** YOUR_DEPLOYED_WEBSITE_URL
 
 ## Features
 
-| Feature | Description |
+Web-Check Sentinel provides a collection of website inspection and reconnaissance checks.
+
+| Category | Description |
 |---|---|
-| Domain Analysis | Explore domain-related information |
-| DNS Lookup | Inspect DNS records |
-| IP Information | View IP-related details |
-| SSL/TLS Analysis | Examine SSL certificates |
-| Security Headers | Inspect HTTP security headers |
-| Technology Detection | Identify website technologies |
+| IP Information | Retrieve website IP-related details |
+| DNS Analysis | Examine domain DNS records |
+| SSL/TLS | Inspect SSL certificates and connection security |
+| Security Headers | Review HTTP security headers |
+| Technology Detection | Identify technologies used by websites |
 | Server Information | Explore publicly available server details |
-| Performance Checks | Examine website performance indicators |
-| Network Analysis | Explore network-related information |
-| Website Reconnaissance | Access multiple inspection tools in one place |
+| Domain Information | Examine domain-related information |
+| Network Analysis | Inspect available network information |
+| Performance Analysis | Explore website performance indicators |
+| Security Checks | Identify potential website security concerns |
 
-*Actual results depend on the availability and configuration of individual checks and external services.*
+*The availability of results depends on individual checks, external APIs, and configuration.*
 
-## Interface Preview
+## Usage
 
-Add screenshots of your actual customized website here.
+1. Open Web-Check Sentinel.
+2. Enter the target website URL or domain.
+3. Select or run the available analysis checks.
+4. Wait for the inspection results.
+5. Explore the collected website information and security insights.
 
-| Homepage | Analysis Interface |
+Use only authorized targets and follow applicable usage restrictions.
+
+## Deployment
+
+The application can be deployed using a supported hosting environment.
+
+Possible deployment options include:
+
+- Netlify
+- Vercel
+- Render
+- Docker
+- Self-hosted deployment
+
+Deployment configuration may vary depending on API requirements and environment variables.
+
+## Configuration Options
+
+The application supports optional environment variables for configuring API integrations, server behavior, and available checks.
+
+### API Keys
+
+| Variable | Purpose |
 |---|---|
-| Add homepage screenshot | Add analysis screenshot |
+| GOOGLE_CLOUD_API_KEY | Enables supported Google API checks |
+| SHODAN_API_KEY | Enables supported Shodan checks |
+| CLOUDMERSIVE_API_KEY | Enables Cloudmersive integration |
+| TRANCO_API_KEY | Supports domain ranking checks |
+| GITHUB_TOKEN | Supports GitHub-related checks |
+| CERTSPOTTER_TOKEN | Supports certificate and subdomain checks |
 
-## Technology Stack
+### Application Settings
 
-- **Frontend Framework:** Astro
-- **Programming:** JavaScript / TypeScript
-- **Structure:** HTML5
-- **Styling:** SCSS / CSS
-- **Runtime:** Node.js
-- **Package Manager:** npm
+| Variable | Purpose |
+|---|---|
+| PORT | API server port |
+| API_ENABLE_RATE_LIMIT | Controls API rate limiting |
+| PUBLIC_API_TIMEOUT_LIMIT | Sets API request timeout |
+| API_CORS_ORIGIN | Configures allowed origins |
+| API_DISABLED_CHECKS | Disables selected checks |
+| API_ENABLED_CHECKS | Enables selected checks |
+| API_BLOCKED_HOSTS | Defines hosts that must not be scanned |
+| CHROME_PATH | Sets Chromium executable path |
+| DISABLE_GUI | Disables the graphical interface |
+| PUBLIC_API_ENDPOINT | Configures the API endpoint |
 
-## Getting Started
+All configuration options are optional unless required by a particular integration.
 
-Follow these steps to run WebGuard on your local machine.
+Add required values to an `.env` file in the project root. Never commit API keys or other secrets to GitHub.
 
-### Requirements
+## Developer Setup
 
-- Node.js
-- npm
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js (compatible project version)
+- Yarn
 - Git
+- Chromium (for checks that require it)
 
 ### Installation
 
@@ -84,7 +154,7 @@ Follow these steps to run WebGuard on your local machine.
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-**2. Open the project directory**
+**2. Navigate to the project folder**
 
 ```bash
 cd YOUR_PROJECT_FOLDER
@@ -93,76 +163,54 @@ cd YOUR_PROJECT_FOLDER
 **3. Install dependencies**
 
 ```bash
-npm install
+yarn install
 ```
 
 **4. Start the development server**
 
 ```bash
-npm run dev
+yarn dev
 ```
 
-**5. Open the application**
+**5. Build for production**
 
-Visit the local URL displayed in your terminal.
-
-## Project Structure
-
-```text
-WebGuard/
-├── public/
-├── src/
-│   ├── components/
-│   ├── data/
-│   ├── layouts/
-│   ├── pages/
-│   └── styles/
-├── package.json
-├── astro.config.mjs
-├── README.md
-└── LICENSE
+```bash
+yarn build
 ```
 
-## Live Application
+**6. Start the production application**
 
-**Live Demo:** YOUR_DEPLOYED_WEBSITE_URL
+```bash
+yarn start
+```
 
-## Who Can Use It?
-
-- Students exploring cybersecurity.
-- Beginners learning website reconnaissance.
-- Developers inspecting website configurations.
-- Security enthusiasts performing authorized analysis.
-- Learners exploring DNS, SSL/TLS, and HTTP security headers.
+Open the local URL displayed in your terminal to access the application.
 
 ## Responsible Usage
 
-WebGuard is intended for educational purposes and authorized website analysis.
+This platform is intended for educational purposes and authorized security analysis.
 
-- Only analyze websites when you have permission or a legitimate basis.
-- Respect applicable laws and website terms.
+- Analyze websites only when you have permission or a legitimate basis.
+- Respect website terms of service and applicable laws.
 - Do not use the platform for unauthorized access or malicious activities.
-
-## Future Improvements
-
-- Enhanced analysis dashboards.
-- More detailed security insights.
-- Improved report generation.
-- Additional visualization options.
-- Better analysis history and result organization.
+- Protect API credentials and sensitive information.
 
 ## Acknowledgements
 
-This project builds upon the open-source [Web Check](https://github.com/Lissy93/web-check) project. We acknowledge the original project and retain its applicable MIT License and copyright notices.
+This project builds upon the open-source [Web Check](https://github.com/Lissy93/web-check) project.
+
+We acknowledge the original project and its contributions to open-source website reconnaissance and security analysis.
 
 ## License
 
-Distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project retains the original MIT License and applicable copyright notices.
+
+See the [LICENSE](LICENSE) file for complete license information.
 
 ---
 
 <p align="center">
-  **WebGuard**
+  **Web-Check Sentinel**
   <br/>
-  Making Website Intelligence Easier to Explore.
+  <i>Explore the Web. Understand Its Security.</i>
 </p>
