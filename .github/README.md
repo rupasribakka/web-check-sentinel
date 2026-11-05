@@ -1,128 +1,168 @@
-# 🛡️ WebCheck Sentinel
+# WebGuard
+### Website Security & Intelligence Analyzer
 
-### See Beyond the Website.
+<p align="center">
+  **Discover • Analyze • Understand**
+</p>
 
-**WebCheck Sentinel** is a website reconnaissance and security analysis platform that brings publicly accessible website intelligence into one place.
+<p align="center">
+  A centralized platform for exploring website infrastructure, inspecting security configurations, and understanding publicly accessible web information.
+</p>
 
-A website is more than what appears on the screen. Behind every domain are DNS records, servers, certificates, technologies, and security configurations. Sentinel helps explore these technical details through a centralized interface.
-
-> Explore the infrastructure. Understand the configuration. Discover what a website reveals.
+<p align="center">
+  ![License](https://img.shields.io/badge/License-MIT-blue)
+  ![Framework](https://img.shields.io/badge/Framework-Astro-orange)
+  ![Focus](https://img.shields.io/badge/Focus-Web%20Security-red)
+  ![Status](https://img.shields.io/badge/Status-Active-success)
+</p>
 
 ---
 
-## 🌐 Why WebCheck Sentinel?
+## About the Project
 
-Understanding a website's technical environment often requires checking multiple tools and services.
+WebGuard is a web-based website security and intelligence analyzer that brings multiple website inspection capabilities together in one place.
 
-WebCheck Sentinel brings several website analysis checks together, helping users explore a website's publicly available technical information without switching between multiple platforms.
+It helps users explore technical information about a website, examine its security configurations, and understand its publicly exposed digital footprint through an organized and interactive interface.
 
-## 🔍 What Can You Discover?
+The goal is to make website reconnaissance more accessible, understandable, and convenient.
 
-| Analysis Area | What It Helps You Explore |
+## Why WebGuard?
+
+Website analysis often involves navigating multiple tools to collect information about domains, IP addresses, certificates, technologies, and security configurations.
+
+WebGuard simplifies this process by providing a centralized environment where users can explore different aspects of a website without switching between multiple interfaces.
+
+## Features
+
+| Feature | Description |
 |---|---|
-| Domain & DNS Intelligence | DNS records, domain information and IP addresses |
-| SSL/TLS Inspection | SSL certificates and TLS connection details |
-| HTTP Security | HTTP response headers and security configurations |
-| Server Intelligence | Server information, location and open ports |
-| Technology Detection | Technologies and frameworks used by a website |
-| Website Analysis | Cookies, redirects, trackers and related information |
-| Threat Intelligence | Available threat and vulnerability-related checks |
+| Domain Analysis | Explore domain-related information |
+| DNS Lookup | Inspect DNS records |
+| IP Information | View IP-related details |
+| SSL/TLS Analysis | Examine SSL certificates |
+| Security Headers | Inspect HTTP security headers |
+| Technology Detection | Identify website technologies |
+| Server Information | Explore publicly available server details |
+| Performance Checks | Examine website performance indicators |
+| Network Analysis | Explore network-related information |
+| Website Reconnaissance | Access multiple inspection tools in one place |
 
-*The listed analysis capabilities are inherited from the upstream Web-Check implementation.*
+*Actual results depend on the availability and configuration of individual checks and external services.*
 
-## ⚙️ How It Works
+## Interface Preview
 
-1. **Enter a Website** – Provide a domain or website URL.
-2. **Initiate Analysis** – The application runs its available website checks.
-3. **Collect Information** – Relevant technical information is retrieved through the configured checks and services.
-4. **Explore Results** – Review the collected information through the analysis dashboard.
+Add screenshots of your actual customized website here.
 
-## 🧰 Technology Stack
+| Homepage | Analysis Interface |
+|---|---|
+| Add homepage screenshot | Add analysis screenshot |
 
-This repository retains the technology stack of its upstream implementation. The main technologies include:
+## Technology Stack
 
-- Astro
-- TypeScript and JavaScript
-- React and Svelte
+- **Frontend Framework:** Astro
+- **Programming:** JavaScript / TypeScript
+- **Structure:** HTML5
+- **Styling:** SCSS / CSS
+- **Runtime:** Node.js
+- **Package Manager:** npm
+
+## Getting Started
+
+Follow these steps to run WebGuard on your local machine.
+
+### Requirements
+
 - Node.js
-- Express.js
-- Yarn
-
-Refer to `package.json` for the complete dependency list.
-
-## 🚀 Run Locally
-
-### Prerequisites
-
-- Node.js compatible with the project
-- Yarn package manager
+- npm
 - Git
 
 ### Installation
 
-```bash
-git clone https://github.com/rupasribakka/web-check-sentinel.git
-cd web-check-sentinel
-yarn install
-```
-
-### Development
+**1. Clone the repository**
 
 ```bash
-yarn dev
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-Open the local development URL displayed in your terminal.
-
-### Production Build
+**2. Open the project directory**
 
 ```bash
-yarn build
-yarn start
+cd YOUR_PROJECT_FOLDER
 ```
 
-Some analysis checks depend on external API credentials or system tools. Refer to `.env.sample` for the available configuration options.
+**3. Install dependencies**
 
-## 🔗 Live Demo
+```bash
+npm install
+```
 
-**Coming soon.**
+**4. Start the development server**
 
-## 📁 Project Structure
+```bash
+npm run dev
+```
+
+**5. Open the application**
+
+Visit the local URL displayed in your terminal.
+
+## Project Structure
 
 ```text
-web-check-sentinel/
-├── api/                  # Website analysis API endpoints
-├── public/               # Static assets
+WebGuard/
+├── public/
 ├── src/
-│   ├── client/           # Frontend application
-│   ├── components/       # UI components
-│   ├── data/              # Analysis configuration
-│   ├── layouts/           # Page layouts
-│   └── pages/             # Application pages
-├── server.js              # Application server
-├── package.json           # Dependencies and scripts
-└── README.md
+│   ├── components/
+│   ├── data/
+│   ├── layouts/
+│   ├── pages/
+│   └── styles/
+├── package.json
+├── astro.config.mjs
+├── README.md
+└── LICENSE
 ```
 
-## ⚠️ Responsible Use
+## Live Application
 
-Use website analysis tools only on domains you own or have explicit permission to assess. Some checks rely on third-party services and may have rate limits or availability restrictions.
+**Live Demo:** YOUR_DEPLOYED_WEBSITE_URL
 
-## 🙌 Credits & Acknowledgements
+## Who Can Use It?
 
-WebCheck Sentinel is based on **[Web-Check](https://github.com/Lissy93/web-check)**, originally created by **[Alicia Sykes (Lissy93)](https://github.com/Lissy93)**.
+- Students exploring cybersecurity.
+- Beginners learning website reconnaissance.
+- Developers inspecting website configurations.
+- Security enthusiasts performing authorized analysis.
+- Learners exploring DNS, SSL/TLS, and HTTP security headers.
 
-The upstream project provided the foundation for the website analysis functionality and application structure. Original copyright notices and the MIT license are retained.
+## Responsible Usage
 
-This repository is an independently maintained derivative project and is not an official release of Web-Check.
+WebGuard is intended for educational purposes and authorized website analysis.
 
-## 📄 License
+- Only analyze websites when you have permission or a legitimate basis.
+- Respect applicable laws and website terms.
+- Do not use the platform for unauthorized access or malicious activities.
 
-This project retains the original **MIT License**. See the [`LICENSE`](LICENSE) file for the complete license terms and copyright notice.
+## Future Improvements
+
+- Enhanced analysis dashboards.
+- More detailed security insights.
+- Improved report generation.
+- Additional visualization options.
+- Better analysis history and result organization.
+
+## Acknowledgements
+
+This project builds upon the open-source [Web Check](https://github.com/Lissy93/web-check) project. We acknowledge the original project and retain its applicable MIT License and copyright notices.
+
+## License
+
+Distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
 <p align="center">
-  <b>WebCheck Sentinel</b><br/>
-  See Beyond the Website.
+  **WebGuard**
+  <br/>
+  Making Website Intelligence Easier to Explore.
 </p>
